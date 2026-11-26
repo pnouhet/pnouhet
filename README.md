@@ -1,16 +1,24 @@
-## Hi there 👋
+pnouhet/README.md
+## Salut, Moi c'est Pierre ! 👋
+### Je suis UI/UX Designer & Développeur Web
+#### 
+```
+...J'adore créer, des applications web/mobile, faire du design graphique, de la musique, etc.
+En ce moment je m'intéresse beaucoup à l'intégration de l'Intelligence Artificielle 
+dans le processus créatif et dans le développement web.
+```
 
-<!--
-**pnouhet/pnouhet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## ➡️ [`Portfolio`](https://pierrenouhet.fr/)  ⬅️
 
-Here are some ideas to get you started:
+## 🛠️ Compétences Dev
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Compétences Dev](https://skillicons.dev/icons?i=html,css,tailwind,js,ts,astro,nextjs,php,symfony,mongodb,supabase&theme=light)
+
+## ✏️ Compétences Design
+
+![Compétences Design](https://skillicons.dev/icons?i=figma,xd,ps,ai,pr,ae,webflow,wordpress&theme=light)
+
+## 📫 Me contacter  
+
+- Email : nouhet.pierre@gmail.com
+- Linkedin : https://www.linkedin.com/in/pierre-nouhet/
