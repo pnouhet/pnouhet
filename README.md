@@ -7,7 +7,7 @@ En ce moment je m'intéresse beaucoup à l'intégration de l'Intelligence Artifi
 dans le processus créatif et dans le développement web.
 ```
 
-## ➡️ [`Portfolio`](https://pierrenouhet.fr/)  ⬅️
+# ➡️ [`Portfolio`](https://pierrenouhet.fr/)  ⬅️
 
 ## 🛠️ Compétences Dev
 
