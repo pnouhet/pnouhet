@@ -4,7 +4,7 @@
 ```
 ...J'adore créer, des applications web/mobile, faire du design graphique, de la musique, etc.
 En ce moment je m'intéresse beaucoup à l'intégration de l'Intelligence Artificielle 
-dans le processus créatif et dans le développement web.
+dans le processus créatif de conception d'interfaces utilisateur et dans le développement web.
 ```
 
 # ➡️ [`Portfolio`](https://pierrenouhet.fr/)  ⬅️
